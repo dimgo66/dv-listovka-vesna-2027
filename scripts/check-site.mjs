@@ -1,0 +1,85 @@
+#!/usr/bin/env node
+import { existsSync } from "node:fs";
+import { readFile, stat } from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const failures = [];
+const check = (condition, message) => {
+  if (!condition) failures.push(message);
+};
+
+const catalog = JSON.parse(
+  await readFile(path.join(root, "src", "data", "catalog.json"), "utf8"),
+);
+const items = catalog.groups.flatMap((group) =>
+  group.sections.flatMap((section) => section.items),
+);
+
+check(catalog.meta.totalCards === items.length, "meta.totalCards не совпадает с числом карточек");
+check(catalog.meta.totalSkus === new Set(items.map((item) => item.sku)).size, "meta.totalSkus не совпадает");
+check(catalog.groups.length === catalog.meta.groups, "Число групп не совпадает с meta.groups");
+check(catalog.groups.length === 9, "Ожидалось 9 групп каталога");
+check(items.length === 143, "Ожидалось 143 карточки (143 изображения из прайса)");
+check(new Set(items.map((item) => item.id)).size === items.length, "Есть повторяющиеся id карточек");
+check(new Set(items.map((item) => item.row)).size === 104, "Ожидались 104 уникальные строки прайса");
+
+let fileCount = 0;
+let bytes = 0;
+for (const item of items) {
+  check(Boolean(item.title && item.fullTitle && item.sku), `Пустые поля у ${item.id}`);
+  check(item.images?.length === 1, `У ${item.id} должна быть одна иллюстрация`);
+  check(!("pricePerPiece" in item) && !("pricePerBox" in item), `Цена попала в публичные данные ${item.id}`);
+  for (const field of ["src", "src2x"]) {
+    const rel = item.images[0][field].replace(/^\//, "");
+    const abs = path.join(root, "public", rel);
+    check(existsSync(abs), `Нет файла ${rel} для ${item.id}`);
+    if (existsSync(abs)) {
+      const info = await stat(abs);
+      check(info.size > 100, `Пустой файл ${rel}`);
+      fileCount += 1;
+      bytes += info.size;
+    }
+  }
+}
+
+for (const relative of [
+  "index.html",
+  "404.html",
+  "assets/styles.css",
+  "assets/app.js",
+  "public/logo-dv.svg",
+  "public/images/spring-wreath.svg",
+  "public/images/spring-sprig.svg",
+  "public/images/spring-background.svg",
+  "public/fonts/RobotoCondensed-Variable.ttf",
+  "public/images/og-spring-2027.jpg",
+]) {
+  check(existsSync(path.join(root, relative)), `Нет обязательного файла ${relative}`);
+}
+
+const html = await readFile(path.join(root, "index.html"), "utf8");
+check(html.includes("Весенняя коллекция"), "В index.html нет названия весенней коллекции");
+check(!html.includes("Новогод"), "В index.html осталось новогоднее название");
+check(!html.includes("garlyanda"), "В index.html осталась новогодняя гирлянда");
+
+const app = await readFile(path.join(root, "assets", "app.js"), "utf8");
+check(app.includes("showModal"), "Лайтбокс не использует showModal");
+check(app.includes("window.print"), "Кнопка печати не вызывает печать");
+check(app.includes("updateVisibleState"), "Поиск не подключён");
+
+const css = await readFile(path.join(root, "assets", "styles.css"), "utf8");
+check(css.includes("@media print"), "Нет печатных стилей");
+check(css.includes("prefers-reduced-motion"), "Нет режима уменьшенной анимации");
+check(!css.includes("linear-gradient(135deg"), "В интерфейсе остался градиент из старой темы");
+
+if (failures.length) {
+  console.error("Проверка не пройдена:\n- " + failures.join("\n- "));
+  process.exitCode = 1;
+} else {
+  console.log(
+    `PASS: ${items.length} карточек, ${catalog.meta.totalSkus} артикулов, ${catalog.groups.length} групп, ` +
+      `${fileCount} WebP-файлов (${(bytes / 1024 / 1024).toFixed(1)} МБ).`,
+  );
+}

@@ -1,0 +1,15 @@
+{
+  "name": "dolche-vita-spring-2027",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Электронный каталог весенней коллекции Dolche Vita 2027",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "test": "node scripts/check-site.mjs",
+    "art": "python scripts/make_spring_art.py",
+    "prepare:catalog": "python scripts/prepare_catalog.py"
+  }
+}
