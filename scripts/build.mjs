@@ -15,6 +15,13 @@ const REQUIRED_FILES = [
   "logo-dv.svg",
   "favicon.ico",
   "favicon.svg",
+  "favicon-16x16.png",
+  "favicon-32x32.png",
+  "favicon-48x48.png",
+  "favicon-192x192.png",
+  "favicon-512x512.png",
+  "apple-touch-icon.png",
+  "site.webmanifest",
   "fonts/RobotoCondensed-Variable.ttf",
   "images/spring-wreath.svg",
   "images/spring-sprig.svg",
@@ -28,8 +35,13 @@ const STATIC_FILES = [
   "logo-dv.svg",
   "favicon.ico",
   "favicon.svg",
+  "favicon-16x16.png",
   "favicon-32x32.png",
+  "favicon-48x48.png",
+  "favicon-192x192.png",
+  "favicon-512x512.png",
   "apple-touch-icon.png",
+  "site.webmanifest",
 ];
 
 const STATIC_DIRS = ["assets", "src/data", "images", "fonts"];
