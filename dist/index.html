@@ -112,13 +112,25 @@
         </svg>
       </button>
       <div class="lightbox-image-wrap">
+        <button type="button" class="lightbox-nav lightbox-prev" aria-label="Предыдущее изображение" hidden>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
         <img class="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+        <button type="button" class="lightbox-nav lightbox-next" aria-label="Следующее изображение" hidden>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <span class="lightbox-counter" id="lightbox-counter" hidden></span>
       </div>
       <div class="lightbox-caption">
         <p class="lightbox-kicker" id="lightbox-kicker"></p>
         <h2 id="lightbox-title"></h2>
         <p class="lightbox-composition" id="lightbox-composition"></p>
         <div class="lightbox-meta" id="lightbox-meta"></div>
+        <div class="lightbox-thumbs" id="lightbox-thumbs" role="group" aria-label="Изображения товара" hidden></div>
       </div>
     </div>
   </dialog>

@@ -21,6 +21,10 @@ const lightboxKicker = document.getElementById("lightbox-kicker");
 const lightboxTitle = document.getElementById("lightbox-title");
 const lightboxComposition = document.getElementById("lightbox-composition");
 const lightboxMeta = document.getElementById("lightbox-meta");
+const lightboxPrev = lightbox.querySelector(".lightbox-prev");
+const lightboxNext = lightbox.querySelector(".lightbox-next");
+const lightboxCounter = document.getElementById("lightbox-counter");
+const lightboxThumbs = document.getElementById("lightbox-thumbs");
 
 const state = {
   groups: [],
@@ -30,6 +34,8 @@ const state = {
   activeGroup: null,
   lastFocused: null,
   observer: null,
+  lightboxItem: null,
+  lightboxIndex: 0,
 };
 
 function normalize(value) {
@@ -56,14 +62,22 @@ function el(tag, className, text) {
   return node;
 }
 
-function imageAlt(item) {
-  return item.variantLabel
-    ? `${item.fullTitle} — ${item.variantLabel}`
-    : item.fullTitle;
+function imageAlt(item, index = 0) {
+  const total = item.images?.length || 1;
+  return total > 1 ? `${item.title} — изображение ${index + 1} из ${total}` : item.title;
 }
 
 function makeBadge(className, text) {
   return el("span", `badge ${className}`, text);
+}
+
+function applyPicture(img, picture, item, imageIndex) {
+  img.src = picture.src;
+  img.srcset = `${picture.src} ${picture.w}w, ${picture.src2x} ${picture.w2x}w`;
+  img.sizes = "(max-width: 600px) calc(50vw - 30px), (max-width: 1140px) 22vw, 190px";
+  img.width = picture.w;
+  img.height = picture.h;
+  img.alt = imageAlt(item, imageIndex);
 }
 
 function createItemCard(item, groupId, initialIndex) {
@@ -71,41 +85,78 @@ function createItemCard(item, groupId, initialIndex) {
   card.dataset.id = item.id;
   card.dataset.sku = item.sku;
   card.dataset.group = groupId;
-  card.tabIndex = 0;
-  card.setAttribute("role", "button");
-  card.setAttribute("aria-label", `Открыть крупное изображение: ${imageAlt(item)}`);
   card._item = item;
   card._searchText = normalize(
-    [item.fullTitle, item.title, item.sku, item.variantLabel, item.composition].join(" "),
+    [item.title, item.sku, item.composition].join(" "),
   );
 
+  const images = item.images || [];
+  if (images.length > 1) card.classList.add("has-gallery");
   const imgWrap = el("div", "item-img-wrap");
-  const picture = item.images?.[0];
-  if (picture) {
-    const img = document.createElement("img");
-    img.className = "item-img";
-    img.src = picture.src;
-    img.srcset = `${picture.src} ${picture.w}w, ${picture.src2x} ${picture.w2x}w`;
-    img.sizes = "(max-width: 600px) calc(50vw - 30px), (max-width: 1140px) 22vw, 190px";
-    img.width = picture.w;
-    img.height = picture.h;
-    img.alt = imageAlt(item);
-    img.decoding = "async";
-    img.loading = initialIndex < 18 ? "eager" : "lazy";
-    imgWrap.appendChild(img);
+  const openBtn = el("button", "item-open");
+  openBtn.type = "button";
+  openBtn.setAttribute("aria-label", `Открыть крупное изображение: ${item.title}`);
+
+  const img = document.createElement("img");
+  img.className = "item-img";
+  img.decoding = "async";
+  img.loading = initialIndex < 18 ? "eager" : "lazy";
+  imgWrap.appendChild(img);
+
+  let activeIndex = 0;
+  let thumbButtons = [];
+
+  const setImage = (index) => {
+    if (!images[index]) return;
+    activeIndex = index;
+    applyPicture(img, images[index], item, index);
+    for (let i = 0; i < thumbButtons.length; i += 1) {
+      const active = i === index;
+      thumbButtons[i].classList.toggle("is-active", active);
+      thumbButtons[i].setAttribute("aria-pressed", String(active));
+    }
+  };
+
+  if (images.length) {
+    setImage(0);
   } else {
+    img.remove();
     imgWrap.appendChild(el("span", "item-no-image", "Нет изображения"));
   }
 
-  if (item.variantLabel) {
-    imgWrap.appendChild(el("span", "item-variant-badge", item.variantLabel));
+  if (images.length > 1) {
+    const thumbs = el("div", "item-thumbs");
+    thumbs.setAttribute("role", "group");
+    thumbs.setAttribute("aria-label", "Изображения товара");
+    thumbButtons = images.map((picture, index) => {
+      const button = el("button", "item-thumb");
+      button.type = "button";
+      button.title = `Изображение ${index + 1}`;
+      button.setAttribute("aria-label", `Показать изображение ${index + 1} из ${images.length}`);
+      button.setAttribute("aria-pressed", String(index === 0));
+      if (index === 0) button.classList.add("is-active");
+      const thumbImg = document.createElement("img");
+      thumbImg.src = picture.src;
+      thumbImg.alt = "";
+      thumbImg.decoding = "async";
+      thumbImg.loading = "lazy";
+      button.appendChild(thumbImg);
+      button.addEventListener("click", (event) => {
+        event.stopPropagation();
+        setImage(index);
+      });
+      thumbs.appendChild(button);
+      return button;
+    });
+    imgWrap.appendChild(thumbs);
   }
+
   if (item.sale) {
     imgWrap.appendChild(el("span", "item-sale-badge", "Распродажа"));
   }
 
   const caption = el("div", "item-caption");
-  caption.appendChild(el("h3", "item-title", item.title || item.fullTitle));
+  caption.appendChild(el("h3", "item-title", item.title));
 
   const meta = el("div", "item-meta");
   if (item.weight) meta.appendChild(makeBadge("badge-weight", item.weight));
@@ -116,17 +167,8 @@ function createItemCard(item, groupId, initialIndex) {
     caption.appendChild(el("p", "item-composition", item.composition));
   }
 
-  card.append(imgWrap, caption);
-
-  const open = () => openLightbox(item);
-  card.addEventListener("click", open);
-  card.addEventListener("keydown", (event) => {
-    if (event.key === "Enter" || event.key === " ") {
-      event.preventDefault();
-      open();
-    }
-  });
-
+  openBtn.addEventListener("click", () => openLightbox(item, activeIndex));
+  card.append(openBtn, imgWrap, caption);
   return card;
 }
 
@@ -290,18 +332,66 @@ function searchChanged() {
   updateVisibleState(searchInput.value);
 }
 
-function openLightbox(item) {
-  const picture = item.images?.[0];
-  if (!picture) return;
-  state.lastFocused = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+function updateLightboxGallery() {
+  const item = state.lightboxItem;
+  if (!item) return;
+  const total = item.images.length;
+  const multiple = total > 1;
+  lightboxPrev.hidden = !multiple;
+  lightboxNext.hidden = !multiple;
+  lightboxCounter.hidden = !multiple;
+  lightboxThumbs.hidden = !multiple;
+  lightboxCounter.textContent = multiple ? `${state.lightboxIndex + 1} / ${total}` : "";
+  if (!multiple) return;
+  Array.from(lightboxThumbs.children).forEach((button, index) => {
+    const active = index === state.lightboxIndex;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-current", active ? "true" : "false");
+  });
+}
+
+function showLightboxImage(index) {
+  const item = state.lightboxItem;
+  if (!item) return;
+  const total = item.images.length;
+  state.lightboxIndex = ((index % total) + total) % total;
+  const picture = item.images[state.lightboxIndex];
   lightboxImg.src = picture.src2x || picture.src;
-  lightboxImg.alt = imageAlt(item);
-  lightboxKicker.textContent = item.variantLabel || "Весенняя коллекция 2027";
-  lightboxTitle.textContent = item.fullTitle || item.title;
+  lightboxImg.alt = imageAlt(item, state.lightboxIndex);
+  updateLightboxGallery();
+}
+
+function renderLightboxThumbs(item) {
+  lightboxThumbs.replaceChildren();
+  if (item.images.length < 2) return;
+  item.images.forEach((picture, index) => {
+    const button = el("button", "lightbox-thumb");
+    button.type = "button";
+    button.title = `Изображение ${index + 1}`;
+    button.setAttribute("aria-label", `Показать изображение ${index + 1} из ${item.images.length}`);
+    const thumbImg = document.createElement("img");
+    thumbImg.src = picture.src;
+    thumbImg.alt = "";
+    thumbImg.decoding = "async";
+    button.appendChild(thumbImg);
+    button.addEventListener("click", () => showLightboxImage(index));
+    lightboxThumbs.appendChild(button);
+  });
+}
+
+function openLightbox(item, startIndex = 0) {
+  if (!item.images?.length) return;
+  state.lastFocused = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  state.lightboxItem = item;
+  state.lightboxIndex = Math.max(0, Math.min(startIndex, item.images.length - 1));
+  lightboxKicker.textContent = "Весенняя коллекция 2027";
+  lightboxTitle.textContent = item.title;
   lightboxComposition.textContent = item.composition || "";
   lightboxMeta.replaceChildren();
   if (item.weight) lightboxMeta.appendChild(makeBadge("badge-weight", item.weight));
   if (item.sku) lightboxMeta.appendChild(makeBadge("badge-sku", item.sku));
+  renderLightboxThumbs(item);
+  showLightboxImage(state.lightboxIndex);
 
   if (typeof lightbox.showModal === "function") {
     lightbox.showModal();
@@ -320,9 +410,28 @@ lightbox.addEventListener("close", () => {
   document.body.classList.remove("lightbox-open");
   lightboxImg.src = PLACEHOLDER_IMAGE;
   lightboxImg.alt = "";
+  state.lightboxItem = null;
+  state.lightboxIndex = 0;
+  lightboxThumbs.replaceChildren();
+  lightboxThumbs.hidden = true;
+  lightboxPrev.hidden = true;
+  lightboxNext.hidden = true;
+  lightboxCounter.hidden = true;
   state.lastFocused?.focus?.({ preventScroll: true });
 });
 lightboxClose.addEventListener("click", closeLightbox);
+lightboxPrev.addEventListener("click", () => showLightboxImage(state.lightboxIndex - 1));
+lightboxNext.addEventListener("click", () => showLightboxImage(state.lightboxIndex + 1));
+lightbox.addEventListener("keydown", (event) => {
+  if (!state.lightboxItem || state.lightboxItem.images.length < 2) return;
+  if (event.key === "ArrowLeft") {
+    event.preventDefault();
+    showLightboxImage(state.lightboxIndex - 1);
+  } else if (event.key === "ArrowRight") {
+    event.preventDefault();
+    showLightboxImage(state.lightboxIndex + 1);
+  }
+});
 lightbox.addEventListener("click", (event) => {
   if (event.target === lightbox) closeLightbox();
 });
@@ -352,7 +461,9 @@ document.addEventListener("keydown", (event) => {
 printBtn.addEventListener("click", async () => {
   printBtn.disabled = true;
   const images = Array.from(
-    catalogEl.querySelectorAll(".item:not([hidden]) .item-img"),
+    catalogEl.querySelectorAll(
+      ".item:not([hidden]) .item-img, .item:not([hidden]) .item-thumb img",
+    ),
   );
   const pending = images
     .filter((img) => !img.complete)

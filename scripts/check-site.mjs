@@ -19,27 +19,35 @@ const items = catalog.groups.flatMap((group) =>
 
 check(catalog.meta.totalCards === items.length, "meta.totalCards не совпадает с числом карточек");
 check(catalog.meta.totalSkus === new Set(items.map((item) => item.sku)).size, "meta.totalSkus не совпадает");
+check(
+  catalog.meta.totalImages === items.reduce((sum, item) => sum + item.images.length, 0),
+  "meta.totalImages не совпадает с числом изображений",
+);
 check(catalog.groups.length === catalog.meta.groups, "Число групп не совпадает с meta.groups");
 check(catalog.groups.length === 9, "Ожидалось 9 групп каталога");
-check(items.length === 143, "Ожидалось 143 карточки (143 изображения из прайса)");
+check(items.length === 104, "Ожидалось 104 карточки — по одной на артикул");
+check(catalog.meta.totalImages === 143, "Ожидалось 143 изображения из прайса");
 check(new Set(items.map((item) => item.id)).size === items.length, "Есть повторяющиеся id карточек");
 check(new Set(items.map((item) => item.row)).size === 104, "Ожидались 104 уникальные строки прайса");
 
 let fileCount = 0;
 let bytes = 0;
 for (const item of items) {
-  check(Boolean(item.title && item.fullTitle && item.sku), `Пустые поля у ${item.id}`);
-  check(item.images?.length === 1, `У ${item.id} должна быть одна иллюстрация`);
+  check(Boolean(item.title && item.sku), `Пустые поля у ${item.id}`);
+  check(!("variantLabel" in item) && !("fullTitle" in item), `Остались поля отдельных дизайнов у ${item.id}`);
+  check(item.images?.length >= 1, `У ${item.id} нет иллюстраций`);
   check(!("pricePerPiece" in item) && !("pricePerBox" in item), `Цена попала в публичные данные ${item.id}`);
-  for (const field of ["src", "src2x"]) {
-    const rel = item.images[0][field].replace(/^\//, "");
-    const abs = path.join(root, rel);
-    check(existsSync(abs), `Нет файла ${rel} для ${item.id}`);
-    if (existsSync(abs)) {
-      const info = await stat(abs);
-      check(info.size > 100, `Пустой файл ${rel}`);
-      fileCount += 1;
-      bytes += info.size;
+  for (const image of item.images) {
+    for (const field of ["src", "src2x"]) {
+      const rel = image[field].replace(/^\//, "");
+      const abs = path.join(root, rel);
+      check(existsSync(abs), `Нет файла ${rel} для ${item.id}`);
+      if (existsSync(abs)) {
+        const info = await stat(abs);
+        check(info.size > 100, `Пустой файл ${rel}`);
+        fileCount += 1;
+        bytes += info.size;
+      }
     }
   }
 }
@@ -88,7 +96,8 @@ if (failures.length) {
   process.exitCode = 1;
 } else {
   console.log(
-    `PASS: ${items.length} карточек, ${catalog.meta.totalSkus} артикулов, ${catalog.groups.length} групп, ` +
-      `${fileCount} WebP-файлов (${(bytes / 1024 / 1024).toFixed(1)} МБ).`,
+    `PASS: карточек — ${items.length}, артикулов — ${catalog.meta.totalSkus}, ` +
+      `изображений — ${catalog.meta.totalImages}, групп — ${catalog.groups.length}, ` +
+      `WebP-файлов — ${fileCount} (${(bytes / 1024 / 1024).toFixed(1)} МБ).`,
   );
 }

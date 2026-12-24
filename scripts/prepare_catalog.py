@@ -265,12 +265,6 @@ def variant_from_filename(filename: str) -> tuple[str | None, int]:
     return None, 0
 
 
-def compact_title(title: str, has_variants: bool) -> str:
-    if not has_variants:
-        return title
-    return re.sub(r",\s*(?:ассорти из )?\d+\s+дизайнов$", "", title)
-
-
 def border_colour(im: Image.Image) -> tuple[float, float, float]:
     w, h = im.size
     strip = max(2, min(w, h) // 60)
@@ -418,6 +412,7 @@ def main():
     seen_rows = []
     all_skus = []
     total_cards = 0
+    total_images = 0
 
     for gid, gtitle, sections in GROUPS:
         out_sections = []
@@ -459,8 +454,6 @@ def main():
                     weight = "60 г · 6 ячеек"
 
                 composition = raw_composition(row, raw_name)
-                has_variants = len(recs) > 1
-                card_base_title = compact_title(title, has_variants)
                 all_skus.append(sku)
                 prices.append({
                     "row": row,
@@ -474,38 +467,43 @@ def main():
                     "pricePerBox": price_box,
                 })
 
+                pictures = []
+                picture_map = []
                 for n, rec in enumerate(recs, 1):
-                    variant_label, _ = variant_from_filename(rec["Файл"])
+                    has_variants = len(recs) > 1
                     suffix = f"-{n:02d}" if has_variants else ""
                     slug = f"{sku}{suffix}"
                     src = RAW_IMAGES / rec["Файл"]
                     pic = prepare_picture(src, slug)
-                    item = {
-                        "id": slug.lower(),
-                        "row": row,
-                        "sku": sku,
-                        "barcode": barcode,
-                        "title": card_base_title if has_variants else title,
-                        "fullTitle": title,
-                        "variantLabel": variant_label,
-                        "composition": composition,
-                        "weight": weight,
-                        "pack": pack,
-                        "pcsPerBox": pcs,
-                        "sale": "распродажа" in raw_name.lower() or row == 127,
-                        "images": [pic],
-                    }
-                    items.append(item)
-                    image_map.append({
-                        "id": item["id"],
-                        "row": row,
-                        "sku": sku,
-                        "variant": variant_label,
+                    pictures.append({**pic, "source": rec["Файл"]})
+                    picture_map.append({
                         "source": rec["Файл"],
                         "src": pic["src"],
                         "src2x": pic["src2x"],
                     })
-                    total_cards += 1
+                    total_images += 1
+                item = {
+                    "id": sku.lower(),
+                    "row": row,
+                    "sku": sku,
+                    "barcode": barcode,
+                    "title": title,
+                    "composition": composition,
+                    "weight": weight,
+                    "pack": pack,
+                    "pcsPerBox": pcs,
+                    "sale": "распродажа" in raw_name.lower() or row == 127,
+                    "images": pictures,
+                }
+                items.append(item)
+                image_map.append({
+                    "id": item["id"],
+                    "row": row,
+                    "sku": sku,
+                    "title": title,
+                    "images": picture_map,
+                })
+                total_cards += 1
             out_sections.append({"id": sid, "title": stitle, "items": items})
         groups_out.append({"id": gid, "title": gtitle, "sections": out_sections})
 
@@ -523,6 +521,7 @@ def main():
             "source": "Копия Прайс DV КП ВЕСНА 2027  (4).xls",
             "totalCards": total_cards,
             "totalSkus": len(set(all_skus)),
+            "totalImages": total_images,
             "groups": len(groups_out),
         },
         "groups": groups_out,
@@ -533,7 +532,8 @@ def main():
     OUT_IMAGE_MAP.write_text(json.dumps(image_map, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
     by_group = [(g["title"], sum(len(s["items"]) for s in g["sections"])) for g in groups_out]
-    print(f"Каталог: {total_cards} карточек, {len(set(all_skus))} артикулов, {len(groups_out)} групп")
+    print(f"Каталог: карточек — {total_cards}, артикулов — {len(set(all_skus))}, "
+          f"изображений — {total_images}, групп — {len(groups_out)}")
     for name, count in by_group:
         print(f"  {name}: {count}")
     print(f"WebP: {len(list(OUT_IMAGES.glob('*.webp')))} файлов, "
