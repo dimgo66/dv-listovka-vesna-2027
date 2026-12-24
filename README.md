@@ -47,13 +47,23 @@ npm test          # проверить состав каталога и нали
 
 ```text
 assets/          CSS и JavaScript сайта
-public/          логотип, весенняя графика, шрифт, favicon, WebP товаров
+images/          весенняя графика, социальная обложка, WebP товаров
+fonts/           локальный шрифт Roboto Condensed
 src/data/        catalog.json — публичные данные каталога
 dist/            готовая статическая сборка сайта
 scripts/         подготовка каталога, генерация декора, сборка и проверка
 research/        в репозитории — image-map.json; остальные материалы локальные
-images/          локальные исходники, извлечённые из XLS (не публикуются)
+source-images/   локальные исходники, извлечённые из XLS (не публикуются)
 ```
+
+### Деплой
+
+Корень репозитория — уже готовая статическая версия сайта: `index.html`,
+`assets/`, `images/`, `fonts/`, `src/data/catalog.json`, логотип и favicon
+лежат по тем же URL, которые использует страница. Поэтому Layero (и любой
+другой статический хостинг) можно публиковать прямо из корня репозитория,
+без команды сборки. Папка `dist/` содержит ту же версию отдельной сборкой
+для хостингов, которым нужна отдельная output-директория.
 
 ## Как обновить товары или картинки
 
@@ -63,17 +73,17 @@ python scripts/prepare_catalog.py
 
 Скрипт заново собирает `src/data/catalog.json`, карту
 `research/image-map.json`, цены `research/catalog-prices.json` и
-WebP-файлы в `public/images/products/` (обычный и увеличенный размер).
+WebP-файлы в `images/products/` (обычный и увеличенный размер).
 Для запуска нужны `openpyxl` и `Pillow` (входят в комплектный Python DSH).
 Для повторной генерации из первичного прайса также понадобятся локальные
-`research/price-source.xlsx` и папка `images/` с исходниками из XLS —
+`research/price-source.xlsx` и папка `source-images/` с исходниками из XLS —
 они намеренно не включены в публичный репозиторий. Для запуска, сборки и
 проверки уже готового проекта эти файлы не нужны.
 
 **Когда придут картинки лучшего разрешения:** в `research/image-map.json`
 у каждой карточки указаны `row`, `sku`, `variant`, `source` (имя файла в
-`images/`) и итоговые `src`/`src2x`. Проще всего заменить исходник в
-`images/` файлом с тем же именем и снова выполнить `prepare_catalog.py` —
+`source-images/`) и итоговые `src`/`src2x`. Проще всего заменить исходник в
+`source-images/` файлом с тем же именем и снова выполнить `prepare_catalog.py` —
 сайт пересоберёт из него прозрачный обрезанный WebP. Если имена новых
 файлов другие, достаточно поменять поле `source` в `image-map.json` или
 добавить соответствие в `prepare_catalog.py`.
@@ -84,7 +94,7 @@ WebP-файлы в `public/images/products/` (обычный и увеличен
 python scripts/make_spring_art.py
 ```
 
-Получаются `public/images/spring-wreath.svg`, `spring-sprig.svg` и
+Получаются `images/spring-wreath.svg`, `spring-sprig.svg` и
 `spring-background.svg`. Там же можно поправить палитру, размеры цветов
 и плотность венка.
 

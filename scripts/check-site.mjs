@@ -33,7 +33,7 @@ for (const item of items) {
   check(!("pricePerPiece" in item) && !("pricePerBox" in item), `Цена попала в публичные данные ${item.id}`);
   for (const field of ["src", "src2x"]) {
     const rel = item.images[0][field].replace(/^\//, "");
-    const abs = path.join(root, "public", rel);
+    const abs = path.join(root, rel);
     check(existsSync(abs), `Нет файла ${rel} для ${item.id}`);
     if (existsSync(abs)) {
       const info = await stat(abs);
@@ -49,12 +49,12 @@ for (const relative of [
   "404.html",
   "assets/styles.css",
   "assets/app.js",
-  "public/logo-dv.svg",
-  "public/images/spring-wreath.svg",
-  "public/images/spring-sprig.svg",
-  "public/images/spring-background.svg",
-  "public/fonts/RobotoCondensed-Variable.ttf",
-  "public/images/og-spring-2027.jpg",
+  "logo-dv.svg",
+  "images/spring-wreath.svg",
+  "images/spring-sprig.svg",
+  "images/spring-background.svg",
+  "fonts/RobotoCondensed-Variable.ttf",
+  "images/og-spring-2027.jpg",
 ]) {
   check(existsSync(path.join(root, relative)), `Нет обязательного файла ${relative}`);
 }

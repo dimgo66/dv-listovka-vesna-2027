@@ -12,7 +12,7 @@ import random
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "public" / "images"
+OUT = ROOT / "images"
 OUT.mkdir(parents=True, exist_ok=True)
 
 

@@ -22,6 +22,18 @@ const REQUIRED_FILES = [
   "images/products/228380-01.webp",
 ];
 
+const STATIC_FILES = [
+  "index.html",
+  "404.html",
+  "logo-dv.svg",
+  "favicon.ico",
+  "favicon.svg",
+  "favicon-32x32.png",
+  "apple-touch-icon.png",
+];
+
+const STATIC_DIRS = ["assets", "src/data", "images", "fonts"];
+
 async function countFiles(dir) {
   let count = 0;
   let bytes = 0;
@@ -42,17 +54,12 @@ async function countFiles(dir) {
 async function main() {
   await rm(distDir, { recursive: true, force: true });
   await mkdir(distDir, { recursive: true });
-  for (const file of ["index.html", "404.html"]) {
+  for (const file of STATIC_FILES) {
     const src = path.join(rootDir, file);
     if (existsSync(src)) await cp(src, path.join(distDir, file));
   }
-  for (const dir of ["assets", "src/data"]) {
+  for (const dir of STATIC_DIRS) {
     await cp(path.join(rootDir, dir), path.join(distDir, dir), { recursive: true });
-  }
-  for (const entry of await readdir(path.join(rootDir, "public"), { withFileTypes: true })) {
-    await cp(path.join(rootDir, "public", entry.name), path.join(distDir, entry.name), {
-      recursive: true,
-    });
   }
   const missing = REQUIRED_FILES.filter((name) => !existsSync(path.join(distDir, name)));
   if (missing.length) throw new Error(`В dist отсутствуют файлы: ${missing.join(", ")}`);

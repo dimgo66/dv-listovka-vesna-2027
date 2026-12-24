@@ -24,11 +24,11 @@ from PIL import Image, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
 WORKBOOK = ROOT / "research" / "price-source.xlsx"
-RAW_IMAGES = ROOT / "images"
+RAW_IMAGES = ROOT / "source-images"
 QUALITY_REPORT = RAW_IMAGES / "_audit" / "quality-report.csv"
 ROW_META = ROOT / "scripts" / "spring2027_rows.json"
 ROW_NAMES = ROOT / "scripts" / "spring2027_names.json"
-OUT_IMAGES = ROOT / "public" / "images" / "products"
+OUT_IMAGES = ROOT / "images" / "products"
 OUT_JSON = ROOT / "src" / "data" / "catalog.json"
 OUT_PRICES = ROOT / "research" / "catalog-prices.json"
 OUT_IMAGE_MAP = ROOT / "research" / "image-map.json"

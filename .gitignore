@@ -8,7 +8,7 @@ Thumbs.db
 
 # Commercial source data: not for public distribution
 /*.xls
-/images/
+/source-images/
 /research/*
 !/research/README.md
 !/research/image-map.json

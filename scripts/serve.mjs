@@ -8,7 +8,6 @@ import { fileURLToPath } from "node:url";
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const requestedDir = process.argv.slice(2).find((value) => !value.startsWith("--")) || ".";
 const baseDir = path.resolve(rootDir, requestedDir);
-const publicDir = path.join(rootDir, "public");
 const portArg = process.argv.find((value) => /^--port=\d+$/.test(value));
 const port = Number(portArg ? portArg.split("=")[1] : process.env.PORT || 5173);
 
@@ -48,18 +47,6 @@ const server = createServer(async (req, res) => {
     if (info?.isDirectory()) {
       filePath = path.join(filePath, "index.html");
       info = await stat(filePath).catch(() => null);
-    }
-    // The dev server runs from the project root, while Vite normally maps
-    // everything in public/ to the site root. Keep the same URLs here.
-    if ((!info || !info.isFile()) && baseDir === rootDir) {
-      const publicPath = path.resolve(publicDir, "." + pathname);
-      if (publicPath === publicDir || publicPath.startsWith(publicDir + path.sep)) {
-        const publicInfo = await stat(publicPath).catch(() => null);
-        if (publicInfo?.isFile()) {
-          filePath = publicPath;
-          info = publicInfo;
-        }
-      }
     }
     if (!info?.isFile()) {
       const notFound = path.join(baseDir, "404.html");
