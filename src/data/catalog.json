@@ -1863,12 +1863,12 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228369.webp?v=bf3a4e1a19",
-         "src2x": "/images/products/228369@2x.webp?v=bf3a4e1a19",
-         "w": 286,
+         "src": "/images/products/228369.webp?v=0d7c76f14a",
+         "src2x": "/images/products/228369@2x.webp?v=0d7c76f14a",
+         "w": 328,
          "h": 500,
-         "w2x": 675,
-         "h2x": 1180,
+         "w2x": 486,
+         "h2x": 740,
          "source": "_quality-updates/228369.jpg"
         }
        ]
