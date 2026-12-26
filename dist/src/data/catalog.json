@@ -915,13 +915,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/227280.webp",
-         "src2x": "/images/products/227280@2x.webp",
-         "w": 137,
-         "h": 72,
-         "w2x": 137,
-         "h2x": 72,
-         "source": "«Счастья, здоровья, удачи» — шоколад молочный — 100 г — арт. 227280 [МАЛО].png"
+         "src": "/images/products/227280.webp?v=85869db967",
+         "src2x": "/images/products/227280@2x.webp?v=85869db967",
+         "w": 420,
+         "h": 221,
+         "w2x": 672,
+         "h2x": 355,
+         "source": "_quality-updates/227280.jpg"
         }
        ]
       },
@@ -938,13 +938,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/227113.webp",
-         "src2x": "/images/products/227113@2x.webp",
-         "w": 47,
-         "h": 97,
-         "w2x": 47,
-         "h2x": 97,
-         "source": "«Счастья и Удачи» — шоколад молочный — 100 г — арт. 227113 [МАЛО].jpg"
+         "src": "/images/products/227113.webp?v=c0f80fb2e2",
+         "src2x": "/images/products/227113@2x.webp?v=c0f80fb2e2",
+         "w": 260,
+         "h": 500,
+         "w2x": 479,
+         "h2x": 918,
+         "source": "_quality-updates/227113.png"
         }
        ]
       }
@@ -1002,13 +1002,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228059.webp",
-         "src2x": "/images/products/228059@2x.webp",
-         "w": 103,
-         "h": 52,
-         "w2x": 103,
-         "h2x": 52,
-         "source": "Мармелад малиновый «Счастья, здоровья, удачи» — 155 г — арт. 228059 [МАЛО].jpg"
+         "src": "/images/products/228059.webp?v=dbb470fc87",
+         "src2x": "/images/products/228059@2x.webp?v=dbb470fc87",
+         "w": 420,
+         "h": 214,
+         "w2x": 1000,
+         "h2x": 511,
+         "source": "_quality-updates/228059.jpg"
         }
        ]
       },
@@ -1307,13 +1307,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228292.webp",
-         "src2x": "/images/products/228292@2x.webp",
-         "w": 116,
-         "h": 119,
-         "w2x": 116,
-         "h2x": 119,
-         "source": "Мармелад грушевый, баночный — 285 г — арт. 228292 [МАЛО].png"
+         "src": "/images/products/228292.webp?v=390c8c6c1f",
+         "src2x": "/images/products/228292@2x.webp?v=390c8c6c1f",
+         "w": 420,
+         "h": 434,
+         "w2x": 425,
+         "h2x": 440,
+         "source": "_quality-updates/228292.png"
         }
        ]
       },
@@ -1330,13 +1330,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228291.webp",
-         "src2x": "/images/products/228291@2x.webp",
-         "w": 112,
-         "h": 112,
-         "w2x": 112,
-         "h2x": 112,
-         "source": "Мармелад малиновый, баночный — 285 г — арт. 228291 [МАЛО].png"
+         "src": "/images/products/228291.webp?v=2867b68313",
+         "src2x": "/images/products/228291@2x.webp?v=2867b68313",
+         "w": 420,
+         "h": 419,
+         "w2x": 472,
+         "h2x": 471,
+         "source": "_quality-updates/228291.png"
         }
        ]
       },
@@ -1353,13 +1353,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228290.webp",
-         "src2x": "/images/products/228290@2x.webp",
-         "w": 115,
-         "h": 118,
-         "w2x": 115,
-         "h2x": 118,
-         "source": "Мармелад лесные ягоды, баночный — 285 г — арт. 228290 [МАЛО].png"
+         "src": "/images/products/228290.webp?v=ad55c171e1",
+         "src2x": "/images/products/228290@2x.webp?v=ad55c171e1",
+         "w": 420,
+         "h": 440,
+         "w2x": 428,
+         "h2x": 449,
+         "source": "_quality-updates/228290.png"
         }
        ]
       },
@@ -1376,13 +1376,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/226504.webp",
-         "src2x": "/images/products/226504@2x.webp",
-         "w": 98,
-         "h": 99,
-         "w2x": 98,
-         "h2x": 99,
-         "source": "Мармелад клубничный, баночный — 285 г — арт. 226504 [МАЛО].png"
+         "src": "/images/products/226504.webp?v=dd3accbc54",
+         "src2x": "/images/products/226504@2x.webp?v=dd3accbc54",
+         "w": 420,
+         "h": 450,
+         "w2x": 997,
+         "h2x": 1069,
+         "source": "_quality-updates/226504.png"
         }
        ]
       },
@@ -1399,13 +1399,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/226505.webp",
-         "src2x": "/images/products/226505@2x.webp",
-         "w": 95,
-         "h": 99,
-         "w2x": 95,
-         "h2x": 99,
-         "source": "Мармелад лимон-фейхоа, баночный — 285 г — арт. 226505 [МАЛО].png"
+         "src": "/images/products/226505.webp?v=e13fd3224a",
+         "src2x": "/images/products/226505@2x.webp?v=e13fd3224a",
+         "w": 420,
+         "h": 455,
+         "w2x": 1000,
+         "h2x": 1083,
+         "source": "_quality-updates/226505.png"
         }
        ]
       },
@@ -1422,13 +1422,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/226503.webp",
-         "src2x": "/images/products/226503@2x.webp",
-         "w": 92,
-         "h": 103,
-         "w2x": 92,
-         "h2x": 103,
-         "source": "Мармелад слива Бахчисарая, баночный — 285 г — арт. 226503 [МАЛО].png"
+         "src": "/images/products/226503.webp?v=aef076fd91",
+         "src2x": "/images/products/226503@2x.webp?v=aef076fd91",
+         "w": 420,
+         "h": 453,
+         "w2x": 1000,
+         "h2x": 1080,
+         "source": "_quality-updates/226503.png"
         }
        ]
       }
@@ -1512,13 +1512,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/226953.webp",
-         "src2x": "/images/products/226953@2x.webp",
-         "w": 146,
-         "h": 149,
-         "w2x": 146,
-         "h2x": 149,
-         "source": "Чай элитный «Дорогой Любимой Единственной» — 50 г — арт. 226953 [МАЛО].png"
+         "src": "/images/products/226953.webp?v=cf270d1dec",
+         "src2x": "/images/products/226953@2x.webp?v=cf270d1dec",
+         "w": 275,
+         "h": 285,
+         "w2x": 275,
+         "h2x": 285,
+         "source": "_quality-updates/226953.png"
         }
        ]
       },
@@ -1581,13 +1581,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/227252.webp",
-         "src2x": "/images/products/227252@2x.webp",
-         "w": 132,
-         "h": 140,
-         "w2x": 132,
-         "h2x": 140,
-         "source": "Чай элитный «Желаю счастья!» — 50 г — арт. 227252 [МАЛО].png"
+         "src": "/images/products/227252.webp?v=b4044e4a4e",
+         "src2x": "/images/products/227252@2x.webp?v=b4044e4a4e",
+         "w": 420,
+         "h": 414,
+         "w2x": 493,
+         "h2x": 487,
+         "source": "_quality-updates/227252.jpg"
         }
        ]
       },
@@ -1604,13 +1604,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228066.webp",
-         "src2x": "/images/products/228066@2x.webp",
-         "w": 146,
-         "h": 144,
-         "w2x": 146,
-         "h2x": 144,
-         "source": "Чай элитный «Пусть сбываются мечты» — 50 г — арт. 228066 [МАЛО].png"
+         "src": "/images/products/228066.webp?v=813a8f0d97",
+         "src2x": "/images/products/228066@2x.webp?v=813a8f0d97",
+         "w": 420,
+         "h": 432,
+         "w2x": 471,
+         "h2x": 485,
+         "source": "_quality-updates/228066.png"
         }
        ]
       },
@@ -1627,13 +1627,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228065.webp",
-         "src2x": "/images/products/228065@2x.webp",
-         "w": 148,
-         "h": 151,
-         "w2x": 148,
-         "h2x": 151,
-         "source": "Чай элитный «Счастья и радости» — 50 г — арт. 228065 [МАЛО].png"
+         "src": "/images/products/228065.webp?v=069068e1b6",
+         "src2x": "/images/products/228065@2x.webp?v=069068e1b6",
+         "w": 420,
+         "h": 432,
+         "w2x": 514,
+         "h2x": 529,
+         "source": "_quality-updates/228065.png"
         }
        ]
       }
@@ -1656,13 +1656,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228724.webp",
-         "src2x": "/images/products/228724@2x.webp",
-         "w": 362,
-         "h": 500,
-         "w2x": 467,
-         "h2x": 644,
-         "source": "Чай «Роза Венеции» — черный, листовой — 125 г — арт. 228724.jpg"
+         "src": "/images/products/228724.webp?v=5b514a9406",
+         "src2x": "/images/products/228724@2x.webp?v=5b514a9406",
+         "w": 289,
+         "h": 499,
+         "w2x": 682,
+         "h2x": 1180,
+         "source": "_quality-updates/228724.jpg"
         }
        ]
       },
@@ -1679,13 +1679,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228723.webp",
-         "src2x": "/images/products/228723@2x.webp",
-         "w": 370,
-         "h": 499,
-         "w2x": 459,
-         "h2x": 620,
-         "source": "Чай «Римские каникулы» — зеленый, листовой — 125 г — арт. 228723.jpg"
+         "src": "/images/products/228723.webp?v=e5aef7ccf5",
+         "src2x": "/images/products/228723@2x.webp?v=e5aef7ccf5",
+         "w": 290,
+         "h": 500,
+         "w2x": 684,
+         "h2x": 1180,
+         "source": "_quality-updates/228723.jpg"
         }
        ]
       },
@@ -1702,13 +1702,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228722.webp",
-         "src2x": "/images/products/228722@2x.webp",
-         "w": 360,
+         "src": "/images/products/228722.webp?v=7551e6362f",
+         "src2x": "/images/products/228722@2x.webp?v=7551e6362f",
+         "w": 327,
          "h": 500,
-         "w2x": 444,
-         "h2x": 616,
-         "source": "Чай «Сицилийское печенье» — черный, листовой — 125 г — арт. 228722.jpg"
+         "w2x": 594,
+         "h2x": 906,
+         "source": "_quality-updates/228722.jpg"
         }
        ]
       },
@@ -1771,13 +1771,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228074.webp",
-         "src2x": "/images/products/228074@2x.webp",
-         "w": 53,
-         "h": 86,
-         "w2x": 53,
-         "h2x": 86,
-         "source": "Чай «Желаю Счастья Вам» — 125 г — арт. 228074 [МАЛО].jpg"
+         "src": "/images/products/228074.webp?v=eb75ec9742",
+         "src2x": "/images/products/228074@2x.webp?v=eb75ec9742",
+         "w": 320,
+         "h": 500,
+         "w2x": 757,
+         "h2x": 1180,
+         "source": "_quality-updates/228074.jpg"
         }
        ]
       },
@@ -1794,13 +1794,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228198.webp",
-         "src2x": "/images/products/228198@2x.webp",
-         "w": 58,
-         "h": 95,
-         "w2x": 58,
-         "h2x": 95,
-         "source": "Чай «От всего сердца» — черный и зеленый, крупнолистовой — 125 г — арт. 228198 [МАЛО].jpg"
+         "src": "/images/products/228198.webp?v=cf5ed02fff",
+         "src2x": "/images/products/228198@2x.webp?v=cf5ed02fff",
+         "w": 295,
+         "h": 500,
+         "w2x": 607,
+         "h2x": 1027,
+         "source": "_quality-updates/228198.png"
         }
        ]
       },
@@ -1817,13 +1817,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228075.webp",
-         "src2x": "/images/products/228075@2x.webp",
-         "w": 60,
-         "h": 93,
-         "w2x": 60,
-         "h2x": 93,
-         "source": "Чай «Счастья и Удачи» — черный и зеленый, крупнолистовой — 125 г — арт. 228075 [МАЛО].jpg"
+         "src": "/images/products/228075.webp?v=23d8635bd9",
+         "src2x": "/images/products/228075@2x.webp?v=23d8635bd9",
+         "w": 323,
+         "h": 500,
+         "w2x": 763,
+         "h2x": 1180,
+         "source": "_quality-updates/228075.jpg"
         }
        ]
       },
@@ -1840,13 +1840,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228086.webp",
-         "src2x": "/images/products/228086@2x.webp",
-         "w": 103,
-         "h": 167,
-         "w2x": 103,
-         "h2x": 167,
-         "source": "Чай «Аристократический» — черный и зеленый, крупнолистовой — 125 г — арт. 228086 [МАЛО].jpg"
+         "src": "/images/products/228086.webp?v=02426d9c3c",
+         "src2x": "/images/products/228086@2x.webp?v=02426d9c3c",
+         "w": 311,
+         "h": 500,
+         "w2x": 734,
+         "h2x": 1180,
+         "source": "_quality-updates/228086.jpg"
         }
        ]
       },
@@ -1863,13 +1863,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228369.webp",
-         "src2x": "/images/products/228369@2x.webp",
-         "w": 76,
-         "h": 129,
-         "w2x": 76,
-         "h2x": 129,
-         "source": "Чай «Счастье мое» — черный цейлонский, крупнолистовой — 125 г — арт. 228369 [МАЛО].jpg"
+         "src": "/images/products/228369.webp?v=0d7c76f14a",
+         "src2x": "/images/products/228369@2x.webp?v=0d7c76f14a",
+         "w": 328,
+         "h": 500,
+         "w2x": 486,
+         "h2x": 740,
+         "source": "_quality-updates/228369.jpg"
         }
        ]
       },
@@ -2054,13 +2054,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/226377.webp",
-         "src2x": "/images/products/226377@2x.webp",
-         "w": 61,
-         "h": 94,
-         "w2x": 61,
-         "h2x": 94,
-         "source": "Самовар «Цветы любви» — черный чай — 50 г — арт. 226377 [МАЛО].png"
+         "src": "/images/products/226377.webp?v=54564de3d1",
+         "src2x": "/images/products/226377@2x.webp?v=54564de3d1",
+         "w": 321,
+         "h": 500,
+         "w2x": 758,
+         "h2x": 1180,
+         "source": "_quality-updates/226377.png"
         }
        ]
       },
@@ -2077,13 +2077,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228492.webp",
-         "src2x": "/images/products/228492@2x.webp",
-         "w": 60,
-         "h": 100,
-         "w2x": 60,
-         "h2x": 100,
-         "source": "Самовар «Волшебный» — черный чай — 50 г — арт. 228492 [МАЛО].png"
+         "src": "/images/products/228492.webp?v=ff84b7cbb7",
+         "src2x": "/images/products/228492@2x.webp?v=ff84b7cbb7",
+         "w": 307,
+         "h": 500,
+         "w2x": 725,
+         "h2x": 1180,
+         "source": "_quality-updates/228492.png"
         }
        ]
       },
@@ -2100,13 +2100,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/226374.webp",
-         "src2x": "/images/products/226374@2x.webp",
-         "w": 58,
-         "h": 96,
-         "w2x": 58,
-         "h2x": 96,
-         "source": "Самовар «Бордо» — черный чай — 50 г — арт. 226374 [МАЛО].png"
+         "src": "/images/products/226374.webp?v=7e09f38a48",
+         "src2x": "/images/products/226374@2x.webp?v=7e09f38a48",
+         "w": 303,
+         "h": 499,
+         "w2x": 716,
+         "h2x": 1180,
+         "source": "_quality-updates/226374.png"
         }
        ]
       },
@@ -2123,13 +2123,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/226376.webp",
-         "src2x": "/images/products/226376@2x.webp",
-         "w": 60,
-         "h": 98,
-         "w2x": 60,
-         "h2x": 98,
-         "source": "Самовар «Жар-птица» — черный чай — 50 г — арт. 226376 [МАЛО].png"
+         "src": "/images/products/226376.webp?v=5d242e3cbc",
+         "src2x": "/images/products/226376@2x.webp?v=5d242e3cbc",
+         "w": 314,
+         "h": 500,
+         "w2x": 743,
+         "h2x": 1180,
+         "source": "_quality-updates/226376.png"
         }
        ]
       },
@@ -2169,13 +2169,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228475.webp",
-         "src2x": "/images/products/228475@2x.webp",
-         "w": 75,
-         "h": 152,
-         "w2x": 75,
-         "h2x": 152,
-         "source": "Самовар «Весенний цветок» — черный чай — 75 г — арт. 228475 [МАЛО].png"
+         "src": "/images/products/228475.webp?v=17a971129b",
+         "src2x": "/images/products/228475@2x.webp?v=17a971129b",
+         "w": 248,
+         "h": 500,
+         "w2x": 367,
+         "h2x": 739,
+         "source": "_quality-updates/228475.png"
         }
        ]
       },
@@ -2192,13 +2192,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/224850.webp",
-         "src2x": "/images/products/224850@2x.webp",
-         "w": 64,
-         "h": 103,
-         "w2x": 64,
-         "h2x": 103,
-         "source": "Самовар «Золотой» — черный и зеленый чай — 75 г — арт. 224850 [МАЛО].png"
+         "src": "/images/products/224850.webp?v=c12558fb37",
+         "src2x": "/images/products/224850@2x.webp?v=c12558fb37",
+         "w": 311,
+         "h": 500,
+         "w2x": 735,
+         "h2x": 1180,
+         "source": "_quality-updates/224850.png"
         }
        ]
       },
@@ -2215,13 +2215,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/224852.webp",
-         "src2x": "/images/products/224852@2x.webp",
-         "w": 50,
-         "h": 87,
-         "w2x": 50,
-         "h2x": 87,
-         "source": "Самовар «Черный» — черный и зеленый чай — 75 г — арт. 224852 [МАЛО].jpg"
+         "src": "/images/products/224852.webp?v=7e30f59a84",
+         "src2x": "/images/products/224852@2x.webp?v=7e30f59a84",
+         "w": 260,
+         "h": 500,
+         "w2x": 613,
+         "h2x": 1180,
+         "source": "_quality-updates/224852.jpg"
         }
        ]
       },
@@ -2238,13 +2238,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228193.webp",
-         "src2x": "/images/products/228193@2x.webp",
-         "w": 66,
-         "h": 102,
-         "w2x": 66,
-         "h2x": 102,
-         "source": "Самовар «Черный №1» — черный и зеленый чай — 75 г — арт. 228193 [МАЛО].png"
+         "src": "/images/products/228193.webp?v=f6cb5a2cda",
+         "src2x": "/images/products/228193@2x.webp?v=f6cb5a2cda",
+         "w": 326,
+         "h": 500,
+         "w2x": 770,
+         "h2x": 1180,
+         "source": "_quality-updates/228193.png"
         }
        ]
       },
@@ -2261,13 +2261,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/224851.webp",
-         "src2x": "/images/products/224851@2x.webp",
-         "w": 54,
-         "h": 99,
-         "w2x": 54,
-         "h2x": 99,
-         "source": "Самовар «Красный» — черный и зеленый чай — 75 г — арт. 224851 [МАЛО].jpg"
+         "src": "/images/products/224851.webp?v=1d3c9a225c",
+         "src2x": "/images/products/224851@2x.webp?v=1d3c9a225c",
+         "w": 312,
+         "h": 500,
+         "w2x": 737,
+         "h2x": 1180,
+         "source": "_quality-updates/224851.png"
         }
        ]
       },
@@ -2284,13 +2284,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228061.webp",
-         "src2x": "/images/products/228061@2x.webp",
-         "w": 55,
-         "h": 93,
-         "w2x": 55,
-         "h2x": 93,
-         "source": "Самовар «Аристократ» — черный чай — 75 г — арт. 228061 [МАЛО].jpg"
+         "src": "/images/products/228061.webp?v=01e0c0499e",
+         "src2x": "/images/products/228061@2x.webp?v=01e0c0499e",
+         "w": 262,
+         "h": 500,
+         "w2x": 618,
+         "h2x": 1180,
+         "source": "_quality-updates/228061.jpg"
         }
        ]
       }
@@ -2521,13 +2521,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/226933.webp",
-         "src2x": "/images/products/226933@2x.webp",
-         "w": 63,
-         "h": 148,
-         "w2x": 63,
-         "h2x": 148,
-         "source": "Чай «Для самой дорогой» — треугольник, черный цейлонский — 75 г — арт. 226933 [МАЛО].jpg"
+         "src": "/images/products/226933.webp?v=8ceb001724",
+         "src2x": "/images/products/226933@2x.webp?v=8ceb001724",
+         "w": 174,
+         "h": 500,
+         "w2x": 305,
+         "h2x": 875,
+         "source": "_quality-updates/226933.jpg"
         }
        ]
       },
@@ -2544,13 +2544,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/226939.webp",
-         "src2x": "/images/products/226939@2x.webp",
-         "w": 48,
-         "h": 149,
-         "w2x": 48,
-         "h2x": 149,
-         "source": "Чай «Для самой красивой» — треугольник, черный цейлонский — 75 г — арт. 226939 [МАЛО].png"
+         "src": "/images/products/226939.webp?v=e5adf804ec",
+         "src2x": "/images/products/226939@2x.webp?v=e5adf804ec",
+         "w": 154,
+         "h": 500,
+         "w2x": 364,
+         "h2x": 1180,
+         "source": "_quality-updates/226939.png"
         }
        ]
       },
@@ -2567,13 +2567,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/226938.webp",
-         "src2x": "/images/products/226938@2x.webp",
-         "w": 61,
-         "h": 165,
-         "w2x": 61,
-         "h2x": 165,
-         "source": "Чай «Для самой любимой» — треугольник, черный цейлонский — 75 г — арт. 226938 [МАЛО].jpg"
+         "src": "/images/products/226938.webp?v=78f5e0ad38",
+         "src2x": "/images/products/226938@2x.webp?v=78f5e0ad38",
+         "w": 157,
+         "h": 500,
+         "w2x": 260,
+         "h2x": 827,
+         "source": "_quality-updates/226938.jpg"
         }
        ]
       }
@@ -2631,13 +2631,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228480-01.webp",
-         "src2x": "/images/products/228480-01@2x.webp",
-         "w": 127,
-         "h": 103,
-         "w2x": 127,
-         "h2x": 103,
-         "source": "Подарочная шкатулка с магнитом «Поздравляю!» — чай черный — 60 г — арт. 228480 — вариант 01 [МАЛО].png"
+         "src": "/images/products/228480-01.webp?v=cf846e2ff8",
+         "src2x": "/images/products/228480-01@2x.webp?v=cf846e2ff8",
+         "w": 420,
+         "h": 302,
+         "w2x": 1000,
+         "h2x": 721,
+         "source": "_quality-updates/228480-01.png"
         },
         {
          "src": "/images/products/228480-02.webp",
@@ -2658,13 +2658,13 @@
          "source": "Подарочная шкатулка с магнитом «Поздравляю!» — чай черный — 60 г — арт. 228480 — вариант 03 [МАЛО].png"
         },
         {
-         "src": "/images/products/228480-04.webp",
-         "src2x": "/images/products/228480-04@2x.webp",
-         "w": 102,
-         "h": 108,
-         "w2x": 102,
-         "h2x": 108,
-         "source": "Подарочная шкатулка с магнитом «Поздравляю!» — чай черный — 60 г — арт. 228480 — вариант 04 [МАЛО].png"
+         "src": "/images/products/228480-04.webp?v=01bb0e79ab",
+         "src2x": "/images/products/228480-04@2x.webp?v=01bb0e79ab",
+         "w": 383,
+         "h": 500,
+         "w2x": 390,
+         "h2x": 509,
+         "source": "_quality-updates/228480-04.png"
         }
        ]
       },
@@ -2681,22 +2681,22 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228481-01.webp",
-         "src2x": "/images/products/228481-01@2x.webp",
-         "w": 82,
-         "h": 123,
-         "w2x": 82,
-         "h2x": 123,
-         "source": "Подарочная шкатулка с магнитом «Для Тебя!» — чай черный — 60 г — арт. 228481 — вариант 01 [МАЛО].png"
+         "src": "/images/products/228481-01.webp?v=c6fccb6d92",
+         "src2x": "/images/products/228481-01@2x.webp?v=c6fccb6d92",
+         "w": 360,
+         "h": 500,
+         "w2x": 851,
+         "h2x": 1180,
+         "source": "_quality-updates/228481-01.png"
         },
         {
-         "src": "/images/products/228481-02.webp",
-         "src2x": "/images/products/228481-02@2x.webp",
-         "w": 130,
-         "h": 100,
-         "w2x": 130,
-         "h2x": 100,
-         "source": "Подарочная шкатулка с магнитом «Для Тебя!» — чай черный — 60 г — арт. 228481 — вариант 02 [МАЛО].png"
+         "src": "/images/products/228481-02.webp?v=e4342caf4e",
+         "src2x": "/images/products/228481-02@2x.webp?v=e4342caf4e",
+         "w": 420,
+         "h": 302,
+         "w2x": 1000,
+         "h2x": 721,
+         "source": "_quality-updates/228481-02.png"
         },
         {
          "src": "/images/products/228481-03.webp",
@@ -2731,13 +2731,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228482-01.webp",
-         "src2x": "/images/products/228482-01@2x.webp",
-         "w": 161,
-         "h": 114,
-         "w2x": 161,
-         "h2x": 114,
-         "source": "Подарочная шкатулка с магнитом «С Праздником!» — чай черный — 60 г — арт. 228482 — вариант 01 [МАЛО].png"
+         "src": "/images/products/228482-01.webp?v=739ae533b5",
+         "src2x": "/images/products/228482-01@2x.webp?v=739ae533b5",
+         "w": 420,
+         "h": 454,
+         "w2x": 665,
+         "h2x": 720,
+         "source": "_quality-updates/228482-01.png"
         },
         {
          "src": "/images/products/228482-02.webp",
@@ -2781,13 +2781,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/228483-01.webp",
-         "src2x": "/images/products/228483-01@2x.webp",
-         "w": 113,
-         "h": 126,
-         "w2x": 113,
-         "h2x": 126,
-         "source": "Подарочная шкатулка с магнитом «Дорогой, Любимой, Единственной!» — чай черный — 60 г — арт. 228483 — вариант 01 [МАЛО].png"
+         "src": "/images/products/228483-01.webp?v=ce646b24f4",
+         "src2x": "/images/products/228483-01@2x.webp?v=ce646b24f4",
+         "w": 387,
+         "h": 464,
+         "w2x": 387,
+         "h2x": 464,
+         "source": "_quality-updates/228483-01.png"
         },
         {
          "src": "/images/products/228483-02.webp",
@@ -2837,13 +2837,13 @@
        "sale": false,
        "images": [
         {
-         "src": "/images/products/223361.webp",
-         "src2x": "/images/products/223361@2x.webp",
-         "w": 56,
-         "h": 96,
-         "w2x": 56,
-         "h2x": 96,
-         "source": "DV «Каппучино Леди» — чай черный с корицей и кокосом — 60 г — арт. 223361 [МАЛО].jpg"
+         "src": "/images/products/223361.webp?v=f013db4cf9",
+         "src2x": "/images/products/223361@2x.webp?v=f013db4cf9",
+         "w": 304,
+         "h": 500,
+         "w2x": 719,
+         "h2x": 1180,
+         "source": "_quality-updates/223361.jpg"
         }
        ]
       }
@@ -2918,13 +2918,13 @@
        "sale": true,
        "images": [
         {
-         "src": "/images/products/224969.webp",
-         "src2x": "/images/products/224969@2x.webp",
-         "w": 109,
-         "h": 84,
-         "w2x": 109,
-         "h2x": 84,
-         "source": "Чайный набор в сумке «RESPECT» — черный чай, кружка — 100 г — арт. 224969 [МАЛО].jpg"
+         "src": "/images/products/224969.webp?v=0bccf9ce99",
+         "src2x": "/images/products/224969@2x.webp?v=0bccf9ce99",
+         "w": 420,
+         "h": 344,
+         "w2x": 941,
+         "h2x": 772,
+         "source": "_quality-updates/224969.png"
         }
        ]
       }

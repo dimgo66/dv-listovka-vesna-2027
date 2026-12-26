@@ -39,7 +39,7 @@ for (const item of items) {
   check(!("pricePerPiece" in item) && !("pricePerBox" in item), `Цена попала в публичные данные ${item.id}`);
   for (const image of item.images) {
     for (const field of ["src", "src2x"]) {
-      const rel = image[field].replace(/^\//, "");
+      const rel = image[field].split("?")[0].replace(/^\//, "");
       const abs = path.join(root, rel);
       check(existsSync(abs), `Нет файла ${rel} для ${item.id}`);
       if (existsSync(abs)) {

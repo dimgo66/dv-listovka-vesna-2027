@@ -32,6 +32,7 @@ OUT_IMAGES = ROOT / "images" / "products"
 OUT_JSON = ROOT / "src" / "data" / "catalog.json"
 OUT_PRICES = ROOT / "research" / "catalog-prices.json"
 OUT_IMAGE_MAP = ROOT / "research" / "image-map.json"
+UPDATES = ROOT / "scripts" / "image-updates.json"
 
 GRID_W, GRID_H = 420, 500
 ZOOM_W, ZOOM_H = 1000, 1180
@@ -392,6 +393,7 @@ def main():
     ws = wb.active
     names = json.loads(ROW_NAMES.read_text(encoding="utf-8"))["ROW_NAMES"]
     meta = json.loads(ROW_META.read_text(encoding="utf-8"))
+    updates = json.loads(UPDATES.read_text(encoding="utf-8"))["items"]
 
     report_rows = list(
         csv.DictReader(QUALITY_REPORT.open(encoding="utf-8-sig", newline=""), delimiter=";")
@@ -473,11 +475,24 @@ def main():
                     has_variants = len(recs) > 1
                     suffix = f"-{n:02d}" if has_variants else ""
                     slug = f"{sku}{suffix}"
-                    src = RAW_IMAGES / rec["Файл"]
+                    update = updates.get(slug)
+                    if update:
+                        src = RAW_IMAGES / update["file"]
+                        used_source = update["file"]
+                    else:
+                        src = RAW_IMAGES / rec["Файл"]
+                        used_source = rec["Файл"]
                     pic = prepare_picture(src, slug)
-                    pictures.append({**pic, "source": rec["Файл"]})
+                    if update:
+                        # A changed file keeps its canonical path, so add a short
+                        # content version to make browsers request the new image
+                        # instead of showing a cached old thumbnail.
+                        version = update["sha256"][:10]
+                        pic["src"] = f"{pic['src']}?v={version}"
+                        pic["src2x"] = f"{pic['src2x']}?v={version}"
+                    pictures.append({**pic, "source": used_source})
                     picture_map.append({
-                        "source": rec["Файл"],
+                        "source": used_source,
                         "src": pic["src"],
                         "src2x": pic["src2x"],
                     })
