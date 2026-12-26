@@ -32,9 +32,9 @@
   "title": "№ 1 «Удачи во всём!» — конфеты «Апельсин в шоколаде»",
   "images": [
    {
-    "source": "№1 «Удачи во всём!» — конфеты «Апельсин в шоколаде» — 270 г — арт. 228584.png",
-    "src": "/images/products/228584.webp",
-    "src2x": "/images/products/228584@2x.webp"
+    "source": "_quality-updates/228584.png",
+    "src": "/images/products/228584.webp?v=ac782b44bf",
+    "src2x": "/images/products/228584@2x.webp?v=ac782b44bf"
    }
   ]
  },
@@ -45,9 +45,9 @@
   "title": "№ 2 «Поздравляю!» — конфеты «Клубника в шоколаде»",
   "images": [
    {
-    "source": "№2 «Поздравляю!» — конфеты «Клубника в шоколаде» — 270 г — арт. 228585.png",
-    "src": "/images/products/228585.webp",
-    "src2x": "/images/products/228585@2x.webp"
+    "source": "_quality-updates/228585.png",
+    "src": "/images/products/228585.webp?v=c5e3907a7b",
+    "src2x": "/images/products/228585@2x.webp?v=c5e3907a7b"
    }
   ]
  },
@@ -58,9 +58,9 @@
   "title": "№ 3 «От всего сердца, от всей души!» — конфеты «Малина в шоколаде»",
   "images": [
    {
-    "source": "№3 «От всего сердца, от всей души!» — конфеты «Малина в шоколаде» — 270 г — арт. 228586.png",
-    "src": "/images/products/228586.webp",
-    "src2x": "/images/products/228586@2x.webp"
+    "source": "_quality-updates/228586.png",
+    "src": "/images/products/228586.webp?v=2c5815176a",
+    "src2x": "/images/products/228586@2x.webp?v=2c5815176a"
    }
   ]
  },
@@ -71,9 +71,9 @@
   "title": "№ 4 «Счастье ждёт тебя!» — шоколадные конфеты, ассорти",
   "images": [
    {
-    "source": "№4 «Счастье ждёт тебя!» — шоколадные конфеты, ассорти — 270 г — арт. 228587.png",
-    "src": "/images/products/228587.webp",
-    "src2x": "/images/products/228587@2x.webp"
+    "source": "_quality-updates/228587.png",
+    "src": "/images/products/228587.webp?v=a18f9385cc",
+    "src2x": "/images/products/228587@2x.webp?v=a18f9385cc"
    }
   ]
  },
@@ -337,9 +337,9 @@
   "title": "Ассорти «Весенняя коллекция» — шоколад, 5 дизайнов",
   "images": [
    {
-    "source": "Ассорти «Весенняя коллекция» — шоколад, 5 дизайнов — 20 г — арт. 228364 — дизайн 01 [МАЛО].png",
-    "src": "/images/products/228364-01.webp",
-    "src2x": "/images/products/228364-01@2x.webp"
+    "source": "_quality-updates/228364-01.jpg",
+    "src": "/images/products/228364-01.webp?v=0516f3c89b",
+    "src2x": "/images/products/228364-01@2x.webp?v=0516f3c89b"
    },
    {
     "source": "Ассорти «Весенняя коллекция» — шоколад, 5 дизайнов — 20 г — арт. 228364 — дизайн 02 [МАЛО].png",
@@ -352,14 +352,14 @@
     "src2x": "/images/products/228364-03@2x.webp"
    },
    {
-    "source": "Ассорти «Весенняя коллекция» — шоколад, 5 дизайнов — 20 г — арт. 228364 — дизайн 04 [МАЛО].png",
-    "src": "/images/products/228364-04.webp",
-    "src2x": "/images/products/228364-04@2x.webp"
+    "source": "_quality-updates/228364-04.jpg",
+    "src": "/images/products/228364-04.webp?v=32a4c9df08",
+    "src2x": "/images/products/228364-04@2x.webp?v=32a4c9df08"
    },
    {
-    "source": "Ассорти «Весенняя коллекция» — шоколад, 5 дизайнов — 20 г — арт. 228364 — дизайн 05 [МАЛО].jpg",
-    "src": "/images/products/228364-05.webp",
-    "src2x": "/images/products/228364-05@2x.webp"
+    "source": "_quality-updates/228364-05.png",
+    "src": "/images/products/228364-05.webp?v=289096f9bb",
+    "src2x": "/images/products/228364-05@2x.webp?v=289096f9bb"
    }
   ]
  },
@@ -383,9 +383,9 @@
   "title": "«Нежность» — шоколад молочный",
   "images": [
    {
-    "source": "«Нежность» — шоколад молочный — 100 г — арт. 228488 [МАЛО].png",
-    "src": "/images/products/228488.webp",
-    "src2x": "/images/products/228488@2x.webp"
+    "source": "_quality-updates/228488.png",
+    "src": "/images/products/228488.webp?v=778622ff09",
+    "src2x": "/images/products/228488@2x.webp?v=778622ff09"
    }
   ]
  },
@@ -396,9 +396,9 @@
   "title": "«Наслаждение» — шоколад молочный",
   "images": [
    {
-    "source": "«Наслаждение» — шоколад молочный — 100 г — арт. 228487 [МАЛО].png",
-    "src": "/images/products/228487.webp",
-    "src2x": "/images/products/228487@2x.webp"
+    "source": "_quality-updates/228487.png",
+    "src": "/images/products/228487.webp?v=4ecb1d6cf5",
+    "src2x": "/images/products/228487@2x.webp?v=4ecb1d6cf5"
    }
   ]
  },
@@ -409,9 +409,9 @@
   "title": "«Сладкие грезы» — шоколад молочный",
   "images": [
    {
-    "source": "«Сладкие грезы» — шоколад молочный — 100 г — арт. 228494 [МАЛО].png",
-    "src": "/images/products/228494.webp",
-    "src2x": "/images/products/228494@2x.webp"
+    "source": "_quality-updates/228494.png",
+    "src": "/images/products/228494.webp?v=fe32859a3a",
+    "src2x": "/images/products/228494@2x.webp?v=fe32859a3a"
    }
   ]
  },
@@ -422,9 +422,9 @@
   "title": "«Богема» — шоколад молочный",
   "images": [
    {
-    "source": "«Богема» — шоколад молочный — 100 г — арт. 228354 [МАЛО].jpg",
-    "src": "/images/products/228354.webp",
-    "src2x": "/images/products/228354@2x.webp"
+    "source": "_quality-updates/228354.jpg",
+    "src": "/images/products/228354.webp?v=c3c5145dd7",
+    "src2x": "/images/products/228354@2x.webp?v=c3c5145dd7"
    }
   ]
  },
@@ -435,9 +435,9 @@
   "title": "«История любви» — шоколад молочный",
   "images": [
    {
-    "source": "«История любви» — шоколад молочный — 100 г — арт. 228356 [МАЛО].jpg",
-    "src": "/images/products/228356.webp",
-    "src2x": "/images/products/228356@2x.webp"
+    "source": "_quality-updates/228356.jpg",
+    "src": "/images/products/228356.webp?v=2c94342119",
+    "src2x": "/images/products/228356@2x.webp?v=2c94342119"
    }
   ]
  },
@@ -448,9 +448,9 @@
   "title": "«Небо Венеции» — шоколад молочный",
   "images": [
    {
-    "source": "«Небо Венеции» — шоколад молочный — 100 г — арт. 228357 [МАЛО].jpg",
-    "src": "/images/products/228357.webp",
-    "src2x": "/images/products/228357@2x.webp"
+    "source": "_quality-updates/228357.jpg",
+    "src": "/images/products/228357.webp?v=5a3fc78c66",
+    "src2x": "/images/products/228357@2x.webp?v=5a3fc78c66"
    }
   ]
  },
@@ -461,9 +461,9 @@
   "title": "«Рандеву» — шоколад молочный",
   "images": [
    {
-    "source": "«Рандеву» — шоколад молочный — 100 г — арт. 228358 [МАЛО].jpg",
-    "src": "/images/products/228358.webp",
-    "src2x": "/images/products/228358@2x.webp"
+    "source": "_quality-updates/228358.jpg",
+    "src": "/images/products/228358.webp?v=0de4f004af",
+    "src2x": "/images/products/228358@2x.webp?v=0de4f004af"
    }
   ]
  },
@@ -474,9 +474,9 @@
   "title": "«Утро в Париже» — шоколад молочный",
   "images": [
    {
-    "source": "«Утро в Париже» — шоколад молочный — 100 г — арт. 228359 [МАЛО].jpg",
-    "src": "/images/products/228359.webp",
-    "src2x": "/images/products/228359@2x.webp"
+    "source": "_quality-updates/228359.jpg",
+    "src": "/images/products/228359.webp?v=a45cf0c368",
+    "src2x": "/images/products/228359@2x.webp?v=a45cf0c368"
    }
   ]
  },
@@ -513,9 +513,9 @@
   "title": "«Россия» — шоколад молочный",
   "images": [
    {
-    "source": "«Россия» — шоколад молочный — 100 г — арт. 227148 [МАЛО].png",
-    "src": "/images/products/227148.webp",
-    "src2x": "/images/products/227148@2x.webp"
+    "source": "_quality-updates/227148.jpg",
+    "src": "/images/products/227148.webp?v=7fd8bdc42b",
+    "src2x": "/images/products/227148@2x.webp?v=7fd8bdc42b"
    }
   ]
  },
@@ -539,9 +539,9 @@
   "title": "Мармелад малиновый «Поздравляю»",
   "images": [
    {
-    "source": "Мармелад малиновый «Поздравляю» — 155 г — арт. 228365 [МАЛО].png",
-    "src": "/images/products/228365.webp",
-    "src2x": "/images/products/228365@2x.webp"
+    "source": "_quality-updates/228365.jpg",
+    "src": "/images/products/228365.webp?v=c091ec5135",
+    "src2x": "/images/products/228365@2x.webp?v=c091ec5135"
    }
   ]
  },
@@ -552,9 +552,9 @@
   "title": "Мармелад малиновый «Сладкие грезы»",
   "images": [
    {
-    "source": "Мармелад малиновый «Сладкие грезы» — 155 г — арт. 228353 [МАЛО].png",
-    "src": "/images/products/228353.webp",
-    "src2x": "/images/products/228353@2x.webp"
+    "source": "_quality-updates/228353.jpg",
+    "src": "/images/products/228353.webp?v=944f80c675",
+    "src2x": "/images/products/228353@2x.webp?v=944f80c675"
    }
   ]
  },
@@ -565,9 +565,9 @@
   "title": "Мармелад малиновый «Волшебное путешествие»",
   "images": [
    {
-    "source": "Мармелад малиновый «Волшебное путешествие» — 155 г — арт. 228352 [МАЛО].png",
-    "src": "/images/products/228352.webp",
-    "src2x": "/images/products/228352@2x.webp"
+    "source": "_quality-updates/228352.png",
+    "src": "/images/products/228352.webp?v=95f8ca45d6",
+    "src2x": "/images/products/228352@2x.webp?v=95f8ca45d6"
    }
   ]
  },
@@ -578,9 +578,9 @@
   "title": "Мармелад малиновый «Римские каникулы»",
   "images": [
    {
-    "source": "Мармелад малиновый «Римские каникулы» — 155 г — арт. 228351 [МАЛО].png",
-    "src": "/images/products/228351.webp",
-    "src2x": "/images/products/228351@2x.webp"
+    "source": "_quality-updates/228351.jpg",
+    "src": "/images/products/228351.webp?v=9a4b960063",
+    "src2x": "/images/products/228351@2x.webp?v=9a4b960063"
    }
   ]
  },
@@ -804,9 +804,9 @@
   "title": "Чай элитный «Дорогой Любимой Единственной»",
   "images": [
    {
-    "source": "_quality-updates/226953.png",
-    "src": "/images/products/226953.webp?v=cf270d1dec",
-    "src2x": "/images/products/226953@2x.webp?v=cf270d1dec"
+    "source": "_quality-updates/226953.jpg",
+    "src": "/images/products/226953.webp?v=28d741801f",
+    "src2x": "/images/products/226953@2x.webp?v=28d741801f"
    }
   ]
  },
@@ -844,8 +844,8 @@
   "images": [
    {
     "source": "_quality-updates/227252.jpg",
-    "src": "/images/products/227252.webp?v=b4044e4a4e",
-    "src2x": "/images/products/227252@2x.webp?v=b4044e4a4e"
+    "src": "/images/products/227252.webp?v=11f695ef3f",
+    "src2x": "/images/products/227252@2x.webp?v=11f695ef3f"
    }
   ]
  },
@@ -856,9 +856,9 @@
   "title": "Чай элитный «Пусть сбываются мечты»",
   "images": [
    {
-    "source": "_quality-updates/228066.png",
-    "src": "/images/products/228066.webp?v=813a8f0d97",
-    "src2x": "/images/products/228066@2x.webp?v=813a8f0d97"
+    "source": "_quality-updates/228066.jpg",
+    "src": "/images/products/228066.webp?v=f8257e6254",
+    "src2x": "/images/products/228066@2x.webp?v=f8257e6254"
    }
   ]
  },
@@ -869,9 +869,9 @@
   "title": "Чай элитный «Счастья и радости»",
   "images": [
    {
-    "source": "_quality-updates/228065.png",
-    "src": "/images/products/228065.webp?v=069068e1b6",
-    "src2x": "/images/products/228065@2x.webp?v=069068e1b6"
+    "source": "_quality-updates/228065.jpg",
+    "src": "/images/products/228065.webp?v=e6a965425c",
+    "src2x": "/images/products/228065@2x.webp?v=e6a965425c"
    }
   ]
  },
@@ -921,9 +921,9 @@
   "title": "Чай «Радостной жизни» — чёрный, крупнолистовой",
   "images": [
    {
-    "source": "Чай «Радостной жизни» — черный, крупнолистовой — 125 г — арт. 228360 [МАЛО].jpg",
-    "src": "/images/products/228360.webp",
-    "src2x": "/images/products/228360@2x.webp"
+    "source": "_quality-updates/228360.jpg",
+    "src": "/images/products/228360.webp?v=a3d533dbf9",
+    "src2x": "/images/products/228360@2x.webp?v=a3d533dbf9"
    }
   ]
  },
@@ -934,9 +934,9 @@
   "title": "Чай «Исполнения желаний» — чёрный и зелёный, крупнолистовой",
   "images": [
    {
-    "source": "Чай «Исполнения желаний» — черный и зеленый, крупнолистовой — 125 г — арт. 228361 [МАЛО].jpg",
-    "src": "/images/products/228361.webp",
-    "src2x": "/images/products/228361@2x.webp"
+    "source": "_quality-updates/228361.jpg",
+    "src": "/images/products/228361.webp?v=8aaf144ec6",
+    "src2x": "/images/products/228361@2x.webp?v=8aaf144ec6"
    }
   ]
  },
@@ -1000,8 +1000,8 @@
   "images": [
    {
     "source": "_quality-updates/228369.jpg",
-    "src": "/images/products/228369.webp?v=0d7c76f14a",
-    "src2x": "/images/products/228369@2x.webp?v=0d7c76f14a"
+    "src": "/images/products/228369.webp?v=bf3a4e1a19",
+    "src2x": "/images/products/228369@2x.webp?v=bf3a4e1a19"
    }
   ]
  },
@@ -1012,9 +1012,9 @@
   "title": "Чай «Поздравляю!» — чёрный цейлонский и индийский, крупнолистовой",
   "images": [
    {
-    "source": "Чай «Поздравляю!» — черный цейлонский и индийский, крупнолистовой — 125 г — арт. 228401 [МАЛО].jpg",
-    "src": "/images/products/228401.webp",
-    "src2x": "/images/products/228401@2x.webp"
+    "source": "_quality-updates/228401.jpg",
+    "src": "/images/products/228401.webp?v=6525f0b8d3",
+    "src2x": "/images/products/228401@2x.webp?v=6525f0b8d3"
    }
   ]
  },
@@ -1025,9 +1025,9 @@
   "title": "Чай «Успешной жизни» — чёрный цейлонский и индийский",
   "images": [
    {
-    "source": "Чай «Успешной жизни» — черный цейлонский и индийский — 320 г — арт. 228454 [МАЛО].jpg",
-    "src": "/images/products/228454.webp",
-    "src2x": "/images/products/228454@2x.webp"
+    "source": "_quality-updates/228454.jpg",
+    "src": "/images/products/228454.webp?v=a312c6c998",
+    "src2x": "/images/products/228454@2x.webp?v=a312c6c998"
    }
   ]
  },
@@ -1038,9 +1038,9 @@
   "title": "Чай «Волшебный Эликсир» — чёрный цейлонский и китайский",
   "images": [
    {
-    "source": "Чай «Волшебный Эликсир» — черный цейлонский и китайский — 320 г — арт. 228455 [МАЛО].jpg",
-    "src": "/images/products/228455.webp",
-    "src2x": "/images/products/228455@2x.webp"
+    "source": "_quality-updates/228455.jpg",
+    "src": "/images/products/228455.webp?v=bb04e7c64b",
+    "src2x": "/images/products/228455@2x.webp?v=bb04e7c64b"
    }
   ]
  },
@@ -1051,9 +1051,9 @@
   "title": "Чай «Цветок 1002 ночи» — чёрный и зелёный, крупнолистовой",
   "images": [
    {
-    "source": "Чай «Цветок 1002 ночи» — черный и зеленый, крупнолистовой — 200 г — арт. 228023 [МАЛО].png",
-    "src": "/images/products/228023.webp",
-    "src2x": "/images/products/228023@2x.webp"
+    "source": "_quality-updates/228023.png",
+    "src": "/images/products/228023.webp?v=87b1f4a860",
+    "src2x": "/images/products/228023@2x.webp?v=87b1f4a860"
    }
   ]
  },
@@ -1064,9 +1064,9 @@
   "title": "Чай «Черника с малиной» — чёрный цейлонский, крупнолистовой",
   "images": [
    {
-    "source": "Чай «Черника с малиной» — черный цейлонский, крупнолистовой — 200 г — арт. 228026 [МАЛО].png",
-    "src": "/images/products/228026.webp",
-    "src2x": "/images/products/228026@2x.webp"
+    "source": "_quality-updates/228026.png",
+    "src": "/images/products/228026.webp?v=0794e93040",
+    "src2x": "/images/products/228026@2x.webp?v=0794e93040"
    }
   ]
  },
@@ -1077,9 +1077,9 @@
   "title": "Чай «Екатерина Великая» — чёрный индийский и цейлонский, крупнолистовой",
   "images": [
    {
-    "source": "Чай «Екатерина Великая» — черный индийский и цейлонский, крупнолистовой — 200 г — арт. 228024 [МАЛО].png",
-    "src": "/images/products/228024.webp",
-    "src2x": "/images/products/228024@2x.webp"
+    "source": "_quality-updates/228024.png",
+    "src": "/images/products/228024.webp?v=8aaa3de61e",
+    "src2x": "/images/products/228024@2x.webp?v=8aaa3de61e"
    }
   ]
  },
@@ -1324,9 +1324,9 @@
   "title": "Чай «Мечты сбываются» — чёрный и зелёный, картонная пачка",
   "images": [
    {
-    "source": "_quality-updates/228200.png",
-    "src": "/images/products/228200.webp?v=ea70b6a43b",
-    "src2x": "/images/products/228200@2x.webp?v=ea70b6a43b"
+    "source": "_quality-updates/228200.jpg",
+    "src": "/images/products/228200.webp?v=3f9e70ec80",
+    "src2x": "/images/products/228200@2x.webp?v=3f9e70ec80"
    }
   ]
  },
@@ -1376,9 +1376,9 @@
   "title": "Чай «Морячка» — чёрный цейлонский, крупнолистовой",
   "images": [
    {
-    "source": "Чай «Морячка» — черный цейлонский, крупнолистовой — 60 г — арт. 228032 [МАЛО].jpg",
-    "src": "/images/products/228032.webp",
-    "src2x": "/images/products/228032@2x.webp"
+    "source": "_quality-updates/228032.png",
+    "src": "/images/products/228032.webp?v=6b02d0a90e",
+    "src2x": "/images/products/228032@2x.webp?v=6b02d0a90e"
    }
   ]
  },
@@ -1399,9 +1399,9 @@
     "src2x": "/images/products/228480-02@2x.webp"
    },
    {
-    "source": "Подарочная шкатулка с магнитом «Поздравляю!» — чай черный — 60 г — арт. 228480 — вариант 03 [МАЛО].png",
-    "src": "/images/products/228480-03.webp",
-    "src2x": "/images/products/228480-03@2x.webp"
+    "source": "_quality-updates/228480-03.png",
+    "src": "/images/products/228480-03.webp?v=7761941356",
+    "src2x": "/images/products/228480-03@2x.webp?v=7761941356"
    },
    {
     "source": "_quality-updates/228480-04.png",
@@ -1432,9 +1432,9 @@
     "src2x": "/images/products/228481-03@2x.webp"
    },
    {
-    "source": "Подарочная шкатулка с магнитом «Для Тебя!» — чай черный — 60 г — арт. 228481 — вариант 04 [МАЛО].png",
-    "src": "/images/products/228481-04.webp",
-    "src2x": "/images/products/228481-04@2x.webp"
+    "source": "_quality-updates/228481-04.png",
+    "src": "/images/products/228481-04.webp?v=19971bf51b",
+    "src2x": "/images/products/228481-04@2x.webp?v=19971bf51b"
    }
   ]
  },
@@ -1488,9 +1488,9 @@
     "src2x": "/images/products/228483-03@2x.webp"
    },
    {
-    "source": "Подарочная шкатулка с магнитом «Дорогой, Любимой, Единственной!» — чай черный — 60 г — арт. 228483 — вариант 04 [МАЛО].jpg",
-    "src": "/images/products/228483-04.webp",
-    "src2x": "/images/products/228483-04@2x.webp"
+    "source": "_quality-updates/228483-04.png",
+    "src": "/images/products/228483-04.webp?v=5bb1c27fda",
+    "src2x": "/images/products/228483-04@2x.webp?v=5bb1c27fda"
    }
   ]
  },
